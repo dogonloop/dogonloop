@@ -26,7 +26,7 @@ I build web applications in TypeScript — React, Next.js, Node — and increasi
 - 🔭 **Currently** deepening on agent orchestration, RAG evaluation, and multi-step tool use.
 - 🌐 **More of my work** at [ghostofweb.com](https://ghostofweb.com).
 
-[Résumé](https://ghostofweb.com/resume.pdf) · [Instagram](https://www.instagram.com/sahiljwet_kk/) · [X](https://x.com/ghostofweb)
+[Résumé](https://ghostofweb.com/resume.pdf) · [Instagram](https://www.instagram.com/sahiljeet_kk/) · [X](https://x.com/ghostofweb)
 
 ## 🚀 Selected work
 
