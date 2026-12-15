@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ghostofweb.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ghostofweb.vercel.app-F5A524?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1d24" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/sahiljeet-singh-kalsi-085844244/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1eiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=1a1d24" alt="LinkedIn" /></a>
+  <a href="https://ghostofweb.com"><img src="https://img.shields.io/badge/Portfolio-ghostofweb.com-F5A524?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1d24" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sahiljeet-singh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1eiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=1a1d24" alt="LinkedIn" /></a>
   <a href="mailto:sahiljeetsinghkalsi@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1d24" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=ghostofweb&label=Profile%20views&color=F5A524&style=for-the-badge" alt="Profile views" />
 </p>
@@ -24,9 +24,17 @@ I build web applications in TypeScript — React, Next.js, Node — and increasi
 
 - 🧠 **Psychology background.** I'm drawn to conversational systems for mental health and social impact, and to the harder question underneath them: how people calibrate trust in what a model tells them, and what an interface owes a user when the answer might be wrong.
 - 🔭 **Currently** deepening on agent orchestration, RAG evaluation, and multi-step tool use.
-- 🌐 **More of my work** at [ghostofweb.vercel.app](https://ghostofweb.vercel.app).
+- 🌐 **More of my work** at [ghostofweb.com](https://ghostofweb.com).
+
+[Résumé](https://ghostofweb.com/resume.pdf) · [Instagram](https://www.instagram.com/sahiljwet_kk/) · [X](https://x.com/ghostofweb)
 
 ## 🚀 Selected work
+
+[Make Video Small](https://makevideosmall.ghostofweb.com/) · [CipherSprint](https://ciphersprint.ghostofweb.com/) · [Gaberina](https://gaberina.ghostofweb.com/) · [SEOMAXXING](https://seomaxxing.ghostofweb.com/)
+
+### [SEOMAXXING](https://github.com/ghostofweb/SEOMAXXING)
+
+A CLI and MCP server for checking search visibility before launch and on live sites.
 
 ### 🎞️ [Make Video Small](https://github.com/ghostofweb/makevideosmall)
 
@@ -42,14 +50,14 @@ A Windows app that makes videos and pictures smaller, on your own PC. Add a vide
 
 <table>
   <tr>
-    <td width="50%"><a href="https://ciphersprint.vercel.app/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/frontend/public/brand/og-image-1200x630.png" alt="CipherSprint: a typing test that decodes as you type" /></a></td>
-    <td width="50%"><a href="https://ciphersprint.vercel.app/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/showcase/07-race-results-head-to-head.png" alt="Results of a 1v1 race: 117 wpm against 91, with both speeds charted" /></a></td>
+    <td width="50%"><a href="https://ciphersprint.ghostofweb.com/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/frontend/public/brand/og-image-1200x630.png" alt="CipherSprint: a typing test that decodes as you type" /></a></td>
+    <td width="50%"><a href="https://ciphersprint.ghostofweb.com/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/showcase/07-race-results-head-to-head.png" alt="Results of a 1v1 race: 117 wpm against 91, with both speeds charted" /></a></td>
   </tr>
 </table>
 
 A typing test that decodes as you type — every new test arrives encrypted and decodes into place. Live WPM, with accuracy scored per character against the source text: correct, incorrect, extra and missed are counted separately rather than collapsed into a single "wrong". On top of that: **1v1 races** where you watch your opponent's caret live on your text, quick match and spectators, replays, a keyboard heatmap of your mistakes with a "practise weak keys" test, 8 languages, and an installable PWA that works offline.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) &nbsp;·&nbsp; [**Try it live →**](https://ciphersprint.vercel.app/)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) &nbsp;·&nbsp; [**Try it live →**](https://ciphersprint.ghostofweb.com/)
 
 ### 🛍️ [Gaberina](https://github.com/ghostofweb/Gaberina)
 
