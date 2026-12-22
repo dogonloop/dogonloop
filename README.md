@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ghostofweb.com"><img src="https://img.shields.io/badge/Portfolio-ghostofweb.com-F5A524?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1d24" alt="Portfolio" /></a>
+  <a href="https://dogonloop.com"><img src="https://img.shields.io/badge/Portfolio-dogonloop.com-F5A524?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1d24" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sahiljeet-singh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1eiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=1a1d24" alt="LinkedIn" /></a>
   <a href="mailto:sahiljeetsinghkalsi@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1d24" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ghostofweb&label=Profile%20views&color=F5A524&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=dogonloop&label=Profile%20views&color=F5A524&style=for-the-badge" alt="Profile views" />
 </p>
 
 ## 👻 About me
@@ -24,42 +24,42 @@ I build web applications in TypeScript — React, Next.js, Node — and increasi
 
 - 🧠 **Psychology background.** I'm drawn to conversational systems for mental health and social impact, and to the harder question underneath them: how people calibrate trust in what a model tells them, and what an interface owes a user when the answer might be wrong.
 - 🔭 **Currently** deepening on agent orchestration, RAG evaluation, and multi-step tool use.
-- 🌐 **More of my work** at [ghostofweb.com](https://ghostofweb.com).
+- 🌐 **More of my work** at [dogonloop.com](https://dogonloop.com).
 
-[Résumé](https://ghostofweb.com/resume.pdf) · [Instagram](https://www.instagram.com/sahiljeet_kk/) · [X](https://x.com/ghostofweb)
+[Résumé](https://dogonloop.com/resume.pdf) · [Instagram](https://www.instagram.com/sahiljeet_kk/) · [X](https://x.com/dogonloop)
 
 ## 🚀 Selected work
 
-[Make Video Small](https://makevideosmall.ghostofweb.com/) · [CipherSprint](https://ciphersprint.ghostofweb.com/) · [Gaberina](https://gaberina.ghostofweb.com/) · [SEOMAXXING](https://seomaxxing.ghostofweb.com/)
+[Make Video Small](https://makevideosmall.dogonloop.com/) · [CipherSprint](https://ciphersprint.dogonloop.com/) · [Gaberina](https://gaberina.dogonloop.com/) · [SEOMAXXING](https://seomaxxing.dogonloop.com/)
 
-### [SEOMAXXING](https://github.com/ghostofweb/SEOMAXXING)
+### [SEOMAXXING](https://github.com/dogonloop/SEOMAXXING)
 
 A CLI and MCP server for checking search visibility before launch and on live sites.
 
-### 🎞️ [Make Video Small](https://github.com/ghostofweb/makevideosmall)
+### 🎞️ [Make Video Small](https://github.com/dogonloop/makevideosmall)
 
-<a href="https://github.com/ghostofweb/makevideosmall"><img src="https://raw.githubusercontent.com/ghostofweb/makevideosmall/main/screenshot.png" width="100%" alt="Make Video Small: a video compared side by side with its smaller copy, and three sizes to choose from" /></a>
+<a href="https://github.com/dogonloop/makevideosmall"><img src="https://raw.githubusercontent.com/dogonloop/makevideosmall/main/screenshot.png" width="100%" alt="Make Video Small: a video compared side by side with its smaller copy, and three sizes to choose from" /></a>
 
 A Windows app that makes videos and pictures smaller, on your own PC. Add a video and it tries three sizes on it, so you see how big each one will be and how it looks next to the original *before* you choose. It also cuts, joins and crops, removes backgrounds, upscales pictures 4× with AI, runs a queue you can pause and reorder, and encodes on NVIDIA, AMD and Intel graphics. Nothing is uploaded, there's no account, and it's open source (MIT).
 
 > **The interesting part:** version 3 is a from-scratch rewrite of an Electron + Python app into **one Rust program with a Slint interface** — memory with an empty window went from about **480 MB to 53 MB**, and opening from **~3 s to under 0.4 s**. The engine knows nothing about the window: every ffmpeg command comes from one pure, unit-tested `plan()` function, and integration tests pause, cancel and restart real encodes against the clock.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Slint](https://img.shields.io/badge/Slint-2379F4?style=flat-square&logo=slint&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0wIDMuNDUgOS44IDIuMXY5LjQ1SDB6TTEwLjk1IDEuOTUgMjQgMHYxMS40SDEwLjk1ek0wIDEyLjZoOS44djkuNDVMMCAyMC43ek0xMC45NSAxMi42SDI0VjI0bC0xMy4wNS0xLjh6Ii8%2BPC9zdmc%2B&logoColor=white) &nbsp;·&nbsp; [**Download for Windows →**](https://github.com/ghostofweb/makevideosmall/releases/latest) &nbsp;·&nbsp; [Website](https://makevideosmall.ghostofweb.com/)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Slint](https://img.shields.io/badge/Slint-2379F4?style=flat-square&logo=slint&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=data:image/svg%2bxml;base64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0wIDMuNDUgOS44IDIuMXY5LjQ1SDB6TTEwLjk1IDEuOTUgMjQgMHYxMS40SDEwLjk1ek0wIDEyLjZoOS44djkuNDVMMCAyMC43ek0xMC45NSAxMi42SDI0VjI0bC0xMy4wNS0xLjh6Ii8%2BPC9zdmc%2B&logoColor=white) &nbsp;·&nbsp; [**Download for Windows →**](https://github.com/dogonloop/makevideosmall/releases/latest) &nbsp;·&nbsp; [Website](https://makevideosmall.dogonloop.com/)
 
-### ⌨️ [CipherSprint](https://github.com/ghostofweb/CipherSprint)
+### ⌨️ [CipherSprint](https://github.com/dogonloop/CipherSprint)
 
 <table>
   <tr>
-    <td width="50%"><a href="https://ciphersprint.ghostofweb.com/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/frontend/public/brand/og-image-1200x630.png" alt="CipherSprint: a typing test that decodes as you type" /></a></td>
-    <td width="50%"><a href="https://ciphersprint.ghostofweb.com/"><img src="https://raw.githubusercontent.com/ghostofweb/CipherSprint/main/showcase/07-race-results-head-to-head.png" alt="Results of a 1v1 race: 117 wpm against 91, with both speeds charted" /></a></td>
+    <td width="50%"><a href="https://ciphersprint.dogonloop.com/"><img src="https://raw.githubusercontent.com/dogonloop/CipherSprint/main/frontend/public/brand/og-image-1200x630.png" alt="CipherSprint: a typing test that decodes as you type" /></a></td>
+    <td width="50%"><a href="https://ciphersprint.dogonloop.com/"><img src="https://raw.githubusercontent.com/dogonloop/CipherSprint/main/showcase/07-race-results-head-to-head.png" alt="Results of a 1v1 race: 117 wpm against 91, with both speeds charted" /></a></td>
   </tr>
 </table>
 
 A typing test that decodes as you type — every new test arrives encrypted and decodes into place. Live WPM, with accuracy scored per character against the source text: correct, incorrect, extra and missed are counted separately rather than collapsed into a single "wrong". On top of that: **1v1 races** where you watch your opponent's caret live on your text, quick match and spectators, replays, a keyboard heatmap of your mistakes with a "practise weak keys" test, 8 languages, and an installable PWA that works offline.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) &nbsp;·&nbsp; [**Try it live →**](https://ciphersprint.ghostofweb.com/)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) &nbsp;·&nbsp; [**Try it live →**](https://ciphersprint.dogonloop.com/)
 
-### 🛍️ [Gaberina](https://github.com/ghostofweb/Gaberina)
+### 🛍️ [Gaberina](https://github.com/dogonloop/Gaberina)
 
 Full-stack e-commerce built as three deployables: a storefront, an Express API, and a separate admin panel for product and order management. Covers the parts that are easy to hand-wave and annoying to actually ship — JWT auth, cart and order state, filtering and sort, Cloudinary image uploads, and live payments through Razorpay and Stripe.
 
@@ -102,26 +102,26 @@ Full-stack e-commerce built as three deployables: a storefront, an Express API, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ghostofweb&custom_title=GitHub%20stats&hide_rank=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=F5A524&icon_color=F5A524&ring_color=F5A524&text_color=c9d1d9" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ghostofweb&custom_title=GitHub%20stats&hide_rank=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=B45309&icon_color=B45309&ring_color=B45309&text_color=24292f" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dogonloop&custom_title=GitHub%20stats&hide_rank=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=F5A524&icon_color=F5A524&ring_color=F5A524&text_color=c9d1d9" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=dogonloop&custom_title=GitHub%20stats&hide_rank=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=B45309&icon_color=B45309&ring_color=B45309&text_color=24292f" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ghostofweb&custom_title=Most%20used%20languages&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=F5A524&text_color=c9d1d9" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghostofweb&custom_title=Most%20used%20languages&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=B45309&text_color=24292f" alt="Most used languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ghostofweb&hide_border=true&background=00000000&ring=F5A524&fire=F5A524&currStreakLabel=F5A524&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
-    <img src="https://streak-stats.demolab.com?user=ghostofweb&hide_border=true&background=00000000&ring=B45309&fire=B45309&currStreakLabel=B45309&currStreakNum=24292f&sideNums=24292f&sideLabels=24292f&dates=57606a&stroke=d0d7de" alt="Contribution streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dogonloop&custom_title=Most%20used%20languages&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=F5A524&text_color=c9d1d9" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dogonloop&custom_title=Most%20used%20languages&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=B45309&text_color=24292f" alt="Most used languages" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghostofweb/ghostofweb/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/ghostofweb/ghostofweb/output/github-snake.svg" alt="A snake eating this year's contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dogonloop&hide_border=true&background=00000000&ring=F5A524&fire=F5A524&currStreakLabel=F5A524&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
+    <img src="https://streak-stats.demolab.com?user=dogonloop&hide_border=true&background=00000000&ring=B45309&fire=B45309&currStreakLabel=B45309&currStreakNum=24292f&sideNums=24292f&sideLabels=24292f&dates=57606a&stroke=d0d7de" alt="Contribution streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dogonloop/dogonloop/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dogonloop/dogonloop/output/github-snake.svg" alt="A snake eating this year's contributions" />
   </picture>
 </p>
 
