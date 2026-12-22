@@ -16,7 +16,7 @@
   <img src="https://komarev.com/ghpvc/?username=dogonloop&label=Profile%20views&color=F5A524&style=for-the-badge" alt="Profile views" />
 </p>
 
-## 👻 About me
+## Sahiljeet Singh Kalsi · [Dog on Loop](https://dogonloop.com/)
 
 I build web applications in TypeScript — React, Next.js, Node — and increasingly spend my time on the layer above the model: **agentic systems, harnesses, and generative AI in production**.
 
