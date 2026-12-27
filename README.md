@@ -30,7 +30,7 @@ I build web applications in TypeScript — React, Next.js, Node — and increasi
 
 ## 🚀 Selected work
 
-[Make Video Small](https://makevideosmall.dogonloop.com/) · [CipherSprint](https://ciphersprint.dogonloop.com/) · [Gaberina](https://gaberina.dogonloop.com/) · [SEOMAXXING](https://seomaxxing.dogonloop.com/)
+[Make Video Small](https://makevideosmall.dogonloop.com/) · [CipherSprint](https://ciphersprint.dogonloop.com/) · [SEOMAXXING](https://seomaxxing.dogonloop.com/) · [Dog on Loop TV](https://tv.dogonloop.com/)
 
 ### [SEOMAXXING](https://github.com/dogonloop/SEOMAXXING)
 
@@ -59,11 +59,17 @@ A typing test that decodes as you type — every new test arrives encrypted and 
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) &nbsp;·&nbsp; [**Try it live →**](https://ciphersprint.dogonloop.com/)
 
-### 🛍️ [Gaberina](https://github.com/dogonloop/Gaberina)
+### 📺 [Dog on Loop TV](https://github.com/dogonloop/dog-on-loop-tv)
 
-Full-stack e-commerce built as three deployables: a storefront, an Express API, and a separate admin panel for product and order management. Covers the parts that are easy to hand-wave and annoying to actually ship — JWT auth, cart and order state, filtering and sort, Cloudinary image uploads, and live payments through Razorpay and Stripe.
+<a href="https://tv.dogonloop.com/"><img src="https://raw.githubusercontent.com/dogonloop/dog-on-loop-tv/main/logo/tv.jpg" width="100%" alt="Dog on Loop TV on a television in a dark living room: a clock, a row of apps and a pixel dog over a live wallpaper" /></a>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+A new home screen for Android TV and Google TV, with live wallpapers, synced lyrics and a page that shows what to watch in your apps. The phone app is the remote, sends videos and photos to the TV, and plays the TV's sound through your headphones. Free, no account, no ads, and the original home screen comes back whenever you want it.
+
+> **The interesting part:** the TV's live sound travels to the phone **over Wi-Fi without falling out of step**. The phone keeps a reserve that adapts between **70 and 450 ms** to the connection, and evens out clock drift by playing up to **0.4% faster or slower**. On older TVs, where Android only offers a sound meter, the app reads it about every 3 ms and joins the overlapping pieces back into one stream.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Android TV](https://img.shields.io/badge/Android_TV-3DDC84?style=flat-square&logo=android&logoColor=white) ![OpenGL ES](https://img.shields.io/badge/OpenGL_ES-5586A4?style=flat-square&logo=opengl&logoColor=white) &nbsp;·&nbsp; [**Install it →**](https://tv.dogonloop.com/) &nbsp;·&nbsp; [Docs](https://tv.dogonloop.com/docs/)
+
+**Also:** [Gaberina](https://github.com/dogonloop/Gaberina), a full-stack perfume shop with a storefront, an Express API, an admin panel, and payments through Razorpay and Stripe. [See it live](https://gaberina.dogonloop.com/).
 
 ## 🧰 Working with
 
@@ -82,7 +88,7 @@ Full-stack e-commerce built as three deployables: a storefront, an Express API, 
   </tr>
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Crust%2Ckotlin%2Ccpp&theme=dark" alt="TypeScript, JavaScript, Python, Rust, Kotlin, C++" /></td>
+    <td><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Crust%2Ckotlin%2Ccpp&theme=dark" alt="TypeScript, JavaScript, Python, Java, Rust, Kotlin, C++" /></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
